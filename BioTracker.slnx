@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BioTracker.API/BioTracker.API.csproj" />
+  <Project Path="BioTracker.Core/BioTracker.Core.csproj" />
+  <Project Path="BioTracker.Tests/BioTracker.Tests.csproj" />
+</Solution>
